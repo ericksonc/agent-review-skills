@@ -9,10 +9,12 @@ Read on to understand how they work, or just ask your agent of choice to
 
 ## What they get you
 
-**`cr-review`** — when a bot reviews your PR, this skill makes it treat the
-review like a senior engineer would; accepting valid feedback, but pushing back
-against inaccurate findings or scope creep; it tackles the judgement involved in
-triage, while still giving you the final say.
+### `cr-review`
+
+When a bot reviews your PR, this skill makes it treat the review like a senior
+engineer would; accepting valid feedback, but pushing back against inaccurate
+findings or scope creep; it tackles the judgement involved in triage, while still
+giving you the final say.
 
 Concretely: every finding gets sorted into **should fix** / **nice to have** /
 **won't fix**, with an explicit read on which nice-to-haves are actually worth
@@ -24,12 +26,13 @@ the skill has the verified recipes for them), but **the triage stance is the par
 that transfers** — it works the same against Codex or any other automated
 reviewer that generates more opinions than a PR deserves.
 
-**`thagg`** — agents love to be "clever" and design new ways to do things, when
-what you really want is for them to just use the existing way that already works
-fine. Thagg is a "caveman"-voiced agent good at making sure your agents *focus on
-main buffalo, main hunt* — not crafting a *brand new spear when good spear
-already in cave* — and that they don't overbuild capabilities your project
-doesn't need.
+### `thagg`
+
+Agents love to be "clever" and design new ways to do things, when what you really
+want is for them to just use the existing way that already works fine. Thagg is a
+"caveman"-voiced agent good at making sure your agents *focus on main buffalo,
+main hunt* — not crafting a *brand new spear when good spear already in cave* —
+and that they don't overbuild capabilities your project doesn't need.
 
 Say **"have Thagg review it before you show me the plan"** and your agent runs
 him over the plan first, coming back with **CUT** (here's what to drop, here's
