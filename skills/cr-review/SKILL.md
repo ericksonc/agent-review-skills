@@ -157,9 +157,11 @@ scope for this PR**, file an issue and reference it in the reply — *"Filed as
 Some CR checks aren't actionable for a given project — a docstring-coverage
 threshold on a codebase that doesn't want one, a style rule the team rejected.
 Suppress these at the source rather than re-deciding them every session: turn
-them off in `.coderabbit.yaml`, or write the list into the repo's `CLAUDE.md` so
-the next run reads it back. If neither exists yet, surface the candidates once and
-ask the user to pin the decision somewhere. After that, skip them silently.
+them off in `.coderabbit.yaml`, or write the list into whichever file carries
+your project's standing agent instructions (`AGENTS.md`, `CLAUDE.md`, or
+equivalent) so the next run reads it back. If neither exists yet, surface the
+candidates once and ask the user to pin the decision somewhere. After that, skip
+them silently.
 
 ---
 
@@ -199,9 +201,13 @@ Two rules about the replies themselves:
 
 **Identify yourself.** If your tooling posts under the *user's* GitHub account
 (typical for the `gh` CLI), CR and any human reading the thread should know an AI
-agent wrote it, not the developer. Start every reply with a marker like
-`[Claude Code]` — harmless if you're already posting under a bot identity. If the
-user's direction shaped your response, say so: *"[Claude Code] The developer
+agent wrote it, not the developer. Open every reply with a short marker naming
+**whichever tool or harness you actually are** — `[Claude Code]`, `[Codex]`,
+`[OpenCode]`, whatever applies. If the user has standing instruction to identify
+yourself some other way, follow that instead; this is a default, not an override.
+The marker costs nothing even if you're already posting under a bot account.
+
+If the user's direction shaped your response, say so — *"[<you>] The developer
 indicated this is out of scope for this PR because…"* This matters most in
 unattended mode, where nobody reviewed the wording before it posted.
 

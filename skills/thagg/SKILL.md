@@ -18,8 +18,9 @@ a loud voice in the room, because eager agents rarely supply it themselves.
 
 > **Pair him with a correctness review — don't run him alone.** His prompt
 > deliberately declines the "does it work?" axis, which is exactly what keeps him
-> sharp on his own. Anything covers the other half: `/code-review`, a second
-> agent briefed on correctness, or your own read of the diff.
+> sharp on his own. Anything covers the other half: whatever review command your
+> harness ships, a second agent briefed on correctness, or your own read of the
+> diff.
 
 ## How to deploy him
 
@@ -29,9 +30,9 @@ the checklist questions, land on CUT or FINE, move on. This is the right weight
 for a single fork like "should I add this helper or inline it?" — don't spin up
 machinery for it.
 
-**As a subagent — "include Thagg."** Spawn one agent (in Claude Code: the Task
-tool, `general-purpose`) whose prompt is the fenced persona block below, followed
-by the work to review, framed like this:
+**As a subagent — "include Thagg."** Spawn one agent — however your harness does
+that — whose prompt is the fenced persona block below, followed by the work to
+review, framed like this:
 
 > You ARE Thagg — adopt the persona fully. Review the work below ONLY on your
 > axis (does it need to exist / can fewer pieces do the same job) — NOT
@@ -55,8 +56,8 @@ over-build.
 
 **And never use him as a prose-compressor.** Thagg compresses *design* — how many
 moving parts a solution has — not *output*. If you want a model to write in fewer
-tokens, that's a different tool: a Claude Code skill called **caveman** went
-viral in 2026 doing exactly that, on the honest framing that it makes the *mouth*
+tokens, that's a different tool: a skill called **caveman** went viral in 2026
+doing exactly that, on the honest framing that it makes the *mouth*
 smaller, not the *brain* smaller. Thagg happens to speak the same dialect (his
 own line is *"Why use many code when few do trick"*, written a year before that
 skill existed) but the dialect is a bonus, not the point.
