@@ -1,9 +1,11 @@
-# Two agent review skills
+# agent-review-skills
 
-Two I actually use, pulled out of my repo and de-personalized so they drop into
-yours. They're plain markdown with a name/description header — nothing in either
-one is tied to a particular agent, so Claude Code, Codex, OpenCode or anything
-else with a skill loader and a shell can run them.
+## TL;DR
+
+These are agent review skills I actually use.
+
+Read on to understand how they work, or just ask your agent of choice to
+*"install these and tell me how they work."*
 
 ## What they get you
 
@@ -39,13 +41,17 @@ keeps him sharp next to something that doesn't.
 
 ## Install
 
-Each skill is a directory under `skills/` containing one `SKILL.md`. Copy the
-ones you want into wherever your harness loads skills from — for Claude Code
-that's `~/.claude/skills/` globally or `.claude/skills/` inside a project:
+Each skill is a directory under `skills/` containing one `SKILL.md` — plain
+markdown with a name/description header, nothing tied to a particular agent. Any
+harness with a skill loader and a shell can run them: Claude Code, Codex,
+OpenCode, whatever you use.
+
+Copy the ones you want into wherever your harness loads skills from — for Claude
+Code that's `~/.claude/skills/` globally, or `.claude/skills/` inside a project:
 
 ```bash
 git clone https://github.com/ericksonc/agent-review-skills.git
-cp -r agent-review-skills/skills/{thagg,cr-review} ~/.claude/skills/
+cp -r agent-review-skills/skills/* ~/.claude/skills/     # or name just the ones you want
 ```
 
 Keep the directory name matching the `name:` in the file's frontmatter, since
@@ -67,9 +73,6 @@ than plumbing, so it should port unchanged.
 `thagg` is one self-contained file — the top half tells your agent how to deploy
 him, the fenced block at the bottom is the persona prompt it hands the subagent.
 Nothing to configure.
-
-If you'd rather not read either one: point your agent at this repo and say *"a
-friend sent me these two skills — install them and tell me what they do."*
 
 ## License
 

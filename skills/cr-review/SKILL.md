@@ -7,7 +7,7 @@ description: Triage CodeRabbit's review on a pull request — gather the complet
 
 CodeRabbit posts a lot on a PR. Most of it is fine, some of it is wrong, and a
 little of it is genuinely important. A review is a set of opinions to weigh, not
-a work order to execute — this skill is the judgment layer that does the
+a work order to execute — this skill is the judgement layer that does the
 weighing.
 
 Step 1 gathers the complete picture, which takes a little care because CR spreads
@@ -134,7 +134,7 @@ Clearly correct. Fix it. No reply needed — the fix is the feedback.
 ### Nice to have
 
 A spectrum, from "good idea with no downside, just do it" to "technically correct
-but adds complexity whose juice isn't worth the squeeze." Use your judgment, and
+but adds complexity whose juice isn't worth the squeeze." Use your judgement, and
 **always say where on that spectrum each one falls.** An undifferentiated
 nice-to-have pile is useless to the user; your read on which ones are worth it is
 the value you're adding.
